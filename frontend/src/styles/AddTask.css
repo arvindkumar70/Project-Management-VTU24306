@@ -1,0 +1,129 @@
+.add-task-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 48px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.dark-mode .add-task-page {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+.add-task-container {
+  background: linear-gradient(135deg, #ffffff 0%, #fafbfc 100%);
+  padding: 48px;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  max-width: 600px;
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+body.dark-mode .add-task-container {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.add-task-container h1 {
+  font-size: 32px;
+  margin-bottom: 32px;
+  color: #1f2937;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+body.dark-mode .add-task-container h1 {
+  color: #e5e7eb;
+}
+
+.error-message-banner,
+.success-message-banner {
+  padding: 16px 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  font-weight: 500;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.error-message-banner {
+  background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+  color: #dc2626;
+  border-left: 4px solid #f44336;
+  box-shadow: 0 2px 8px rgba(244, 67, 54, 0.1);
+}
+
+body.dark-mode .error-message-banner {
+  background: linear-gradient(135deg, #7f1d1d 0%, #991b1b 100%);
+  color: #fca5a5;
+  border-left-color: #f87171;
+}
+
+.success-message-banner {
+  background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%);
+  color: #166534;
+  border-left: 4px solid #4caf50;
+  box-shadow: 0 2px 8px rgba(76, 175, 80, 0.1);
+}
+
+body.dark-mode .success-message-banner {
+  background: linear-gradient(135deg, #166534 0%, #15803d 100%);
+  color: #86efac;
+  border-left-color: #4ade80;
+}
+
+@media (max-width: 768px) {
+  .add-task-page {
+    padding: 32px 16px;
+  }
+
+  .add-task-container {
+    padding: 32px 24px;
+  }
+
+  .add-task-container h1 {
+    font-size: 28px;
+    margin-bottom: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .add-task-page {
+    padding: 20px 12px;
+  }
+
+  .add-task-container {
+    padding: 24px 16px;
+    border-radius: 12px;
+  }
+
+  .add-task-container h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .error-message-banner,
+  .success-message-banner {
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,183 @@
+:root {
+  --color-purple: #8b5cf6;
+  --color-pink: #ec4899;
+  --color-orange: #f97316;
+  --color-yellow: #eab308;
+  --color-green: #10b981;
+  --color-teal: #14b8a6;
+  --color-blue: #3b82f6;
+  --color-indigo: #6366f1;
+  --color-red: #ef4444;
+  --gradient-rainbow: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #fda085 100%);
+  --gradient-hero: linear-gradient(135deg, #667eea 0%, #764ba2 40%, #f093fb 70%, #4facfe 100%);
+  --gradient-nav: linear-gradient(90deg, #667eea 0%, #764ba2 35%, #f093fb 70%, #4facfe 100%);
+  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-success: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  --gradient-danger: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --gradient-warning: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);
+  --shadow-colorful: 0 8px 32px rgba(102, 126, 234, 0.25);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  background: linear-gradient(160deg, #fdf4ff 0%, #eff6ff 35%, #ecfdf5 70%, #fff7ed 100%);
+  background-attachment: fixed;
+  color: #1f2937;
+  line-height: 1.6;
+  transition: background 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+}
+
+body.dark-mode {
+  background: linear-gradient(160deg, #1a1033 0%, #0f172a 40%, #0c1929 70%, #1a0a2e 100%);
+  background-attachment: fixed;
+  color: #e5e7eb;
+}
+
+.btn-ghost {
+  background: rgba(255, 255, 255, 0.9);
+  color: #6366f1;
+  border: 2px solid rgba(102, 126, 234, 0.3);
+  box-shadow: none;
+}
+
+.btn-ghost:hover {
+  background: white;
+  border-color: #764ba2;
+  color: #764ba2;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+body.dark-mode .btn-ghost {
+  background: rgba(30, 41, 59, 0.8);
+  color: #c4b5fd;
+  border-color: rgba(139, 92, 246, 0.4);
+}
+
+body.dark-mode .btn-ghost:hover {
+  background: #334155;
+  border-color: #a78bfa;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.12);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary {
+  background: var(--gradient-primary);
+  color: white;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  box-shadow: 0 6px 20px rgba(118, 75, 162, 0.5);
+}
+
+.btn-complete {
+  background: var(--gradient-success);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 10px;
+  margin-right: 10px;
+  box-shadow: 0 4px 12px rgba(17, 153, 142, 0.35);
+}
+
+.btn-complete:hover {
+  background: linear-gradient(135deg, #38ef7d 0%, #11998e 100%);
+  box-shadow: 0 6px 16px rgba(56, 239, 125, 0.4);
+}
+
+.btn-delete {
+  background: var(--gradient-danger);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(245, 87, 108, 0.35);
+}
+
+.btn-delete:hover {
+  background: linear-gradient(135deg, #f5576c 0%, #f093fb 100%);
+  box-shadow: 0 6px 16px rgba(245, 87, 108, 0.45);
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #a855f7 0%, #6366f1 100%);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(168, 85, 247, 0.3);
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+  box-shadow: 0 6px 16px rgba(168, 85, 247, 0.4);
+}
+
+.error-message {
+  color: #f5576c;
+  font-size: 12px;
+  margin-top: 5px;
+  display: block;
+}
+
+.error-banner {
+  background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%);
+  color: #be123c;
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border-left: 4px solid #f5576c;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+body.dark-mode .error-banner {
+  background: linear-gradient(135deg, #4a1942 0%, #3b1535 100%);
+  color: #fda4af;
+  border-left-color: #f093fb;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+
+  .btn {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+}

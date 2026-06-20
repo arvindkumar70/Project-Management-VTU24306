@@ -1,0 +1,120 @@
+nav.navbar {
+  background: var(--gradient-nav);
+  background-size: 200% 100%;
+  animation: navShimmer 8s ease infinite;
+  color: white;
+  padding: 1rem 0;
+  box-shadow: 0 4px 24px rgba(102, 126, 234, 0.35);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+@keyframes navShimmer {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+body.dark-mode nav.navbar {
+  background: linear-gradient(90deg, #4c1d95 0%, #581c87 35%, #831843 70%, #1e3a5f 100%);
+  background-size: 200% 100%;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+.navbar-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar-content h2 {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-content h2 a {
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+  padding: 8px 14px;
+  border-radius: 10px;
+}
+
+.navbar-content h2 a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateX(2px) scale(1.02);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 6px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+}
+
+.nav-links a:hover {
+  background: rgba(255, 255, 255, 0.28);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.nav-links li:nth-child(1) a:hover { background: rgba(99, 102, 241, 0.5); }
+.nav-links li:nth-child(2) a:hover { background: rgba(236, 72, 153, 0.5); }
+.nav-links li:nth-child(3) a:hover { background: rgba(249, 115, 22, 0.5); }
+.nav-links li:nth-child(4) a:hover { background: rgba(16, 185, 129, 0.5); }
+.nav-links li:nth-child(5) a:hover { background: rgba(234, 179, 8, 0.5); }
+
+.main-content {
+  flex: 1;
+  padding-top: 20px;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+@media (max-width: 768px) {
+  .navbar-content {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar-content h2 {
+    font-size: 18px;
+  }
+
+  .nav-links {
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links a {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+}
